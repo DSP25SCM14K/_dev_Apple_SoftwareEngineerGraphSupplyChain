@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dev Kumar - graph supply chain software engineering portfolio for Neo4j, Cypher, graph data modeling, Java, Python, Spring Boot, FastAPI, ETL pipelines, Kafka, Snowflake, Hadoop, knowledge graphs, and supply-chain analytics."
+    />
+    <title>Dev Kumar | Graph Supply Chain Engineering</title>
+    <link rel="preload" href="./assets/graph-supply-chain-hero.png" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="signal-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span>Dev Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#platform">Platform</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="./assets/graph-supply-chain-hero.png" alt="" />
+          <div class="scan-layer"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Graph engineering - Neo4j, Cypher, Java, Python, supply chain</p>
+          <h1>Graph systems that make complex supply chains traceable.</h1>
+          <p class="hero-copy">
+            I build backend services and data pipelines that connect products, suppliers, factories, logistics,
+            skills, users, and outcomes as relationship-aware systems. My work turns messy operational data into
+            graph models, traversal APIs, analytics dashboards, and recommendation flows teams can reason about.
+          </p>
+
+          <div class="dynamic-line" aria-live="polite">
+            <span class="line-label">Modeling</span>
+            <span id="dynamic-text"></span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics reveal" aria-label="Selected graph and supply-chain engineering impact">
+          <article>
+            <span class="metric-value" data-count="35">0</span>
+            <span class="metric-suffix">%</span>
+            <span class="metric-label">recommendation accuracy lift</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="100">0</span>
+            <span class="metric-suffix">K+</span>
+            <span class="metric-label">entities modeled as nodes</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="2">0</span>
+            <span class="metric-suffix">M+</span>
+            <span class="metric-label">relationships modeled</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="50">0</span>
+            <span class="metric-suffix">M+</span>
+            <span class="metric-label">daily records processed</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section platform-section reveal" id="platform">
+        <div class="section-heading">
+          <p class="eyebrow">Graph Supply Chain Platform</p>
+          <h2>Supply-chain software becomes clearer when products, suppliers, factories, routes, risks, and decisions are modeled as connected data instead of isolated tables.</h2>
+        </div>
+
+        <div class="principle-grid">
+          <article class="principle-card">
+            <span class="card-index">01</span>
+            <h3>Model relationships first</h3>
+            <p>Nodes, relationships, traversals, graph theory, and Cypher-style query patterns make the business topology visible and queryable.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">02</span>
+            <h3>Integrate operations</h3>
+            <p>Kafka, Spark, Hadoop, Hive, Snowflake, MongoDB, PostgreSQL, and SQL/NoSQL sync pipelines keep graph data current.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">03</span>
+            <h3>Serve fast traversal APIs</h3>
+            <p>Java Spring Boot, Python FastAPI, REST, gRPC, GraphQL, microservices, and performance tuning turn graph insight into product workflows.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">04</span>
+            <h3>Operationalize insight</h3>
+            <p>GDS-style centrality, risk scoring, dashboards, Grafana, CI/CD, Docker, Kubernetes, and data-quality checks support reliable decisions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section diagram-section reveal" aria-labelledby="diagram-title">
+        <div class="section-heading">
+          <p class="eyebrow">Graph Architecture</p>
+          <h2 id="diagram-title">A supply-chain graph stack from operational sources and ETL pipelines to graph storage, traversal APIs, analytics, dashboards, and AI knowledge retrieval.</h2>
+        </div>
+
+        <div class="diagram-shell">
+          <svg class="architecture-diagram" viewBox="0 0 1160 650" role="img" aria-labelledby="svg-title svg-desc">
+            <title id="svg-title">Graph supply chain software architecture</title>
+            <desc id="svg-desc">Operational supply-chain systems flow through ETL and streaming integration into a graph core, traversal APIs, graph analytics, dashboards, and knowledge graph retrieval.</desc>
+            <defs>
+              <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="35%" stop-color="#2dd4bf" />
+                <stop offset="68%" stop-color="#22c55e" />
+                <stop offset="100%" stop-color="#f59e0b" />
+              </linearGradient>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <g class="diagram-grid">
+              <path d="M56 90H1104M56 220H1104M56 350H1104M56 480H1104M56 610H1104" />
+              <path d="M156 50V610M330 50V610M504 50V610M678 50V610M852 50V610M1026 50V610" />
+            </g>
+
+            <g class="diagram-node node-input">
+              <rect x="56" y="220" width="194" height="188" rx="8" />
+              <text x="153" y="264">Operational Data</text>
+              <text x="153" y="304">suppliers</text>
+              <text x="153" y="338">factories</text>
+              <text x="153" y="372">routes + demand</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="302" y="82" width="220" height="136" rx="8" />
+              <text x="412" y="126">Data Integration</text>
+              <text x="412" y="162">Kafka + ETL</text>
+              <text x="412" y="192">Snowflake / Hive</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="302" y="432" width="220" height="136" rx="8" />
+              <text x="412" y="476">Quality Checks</text>
+              <text x="412" y="512">schema freshness</text>
+              <text x="412" y="542">reconciliation</text>
+            </g>
+
+            <g class="diagram-node node-core">
+              <rect x="584" y="194" width="286" height="202" rx="8" />
+              <text x="727" y="242">Graph Core</text>
+              <text x="727" y="284">nodes + relationships</text>
+              <text x="727" y="320">Cypher traversal</text>
+              <text x="727" y="356">entity resolution</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="928" y="66" width="180" height="136" rx="8" />
+              <text x="1018" y="110">Graph APIs</text>
+              <text x="1018" y="146">REST / GraphQL</text>
+              <text x="1018" y="176">gRPC services</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="928" y="258" width="180" height="136" rx="8" />
+              <text x="1018" y="302">Graph Analytics</text>
+              <text x="1018" y="338">centrality</text>
+              <text x="1018" y="368">risk scoring</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="928" y="450" width="180" height="136" rx="8" />
+              <text x="1018" y="494">Decision Apps</text>
+              <text x="1018" y="530">dashboards</text>
+              <text x="1018" y="560">RAG insights</text>
+            </g>
+
+            <path class="flow-line primary" d="M250 313H302" />
+            <path class="flow-line primary" d="M522 150C562 150 548 294 584 294" />
+            <path class="flow-line primary" d="M522 500C572 500 548 338 584 338" />
+            <path class="flow-line primary" d="M870 254C902 232 894 134 928 134" />
+            <path class="flow-line primary" d="M870 306H928" />
+            <path class="flow-line primary" d="M870 362C902 394 894 518 928 518" />
+
+            <circle class="pulse-dot dot-one" cx="276" cy="313" r="7" />
+            <circle class="pulse-dot dot-two" cx="574" cy="294" r="7" />
+            <circle class="pulse-dot dot-three" cx="898" cy="306" r="7" />
+            <circle class="pulse-dot dot-four" cx="900" cy="518" r="7" />
+
+            <g class="diagram-badge">
+              <rect x="78" y="76" width="178" height="42" rx="8" />
+              <text x="167" y="103">connected data</text>
+            </g>
+            <g class="diagram-badge">
+              <rect x="494" y="590" width="216" height="42" rx="8" />
+              <text x="602" y="617">traversal insight</text>
+            </g>
+            <g class="diagram-badge">
+              <rect x="844" y="592" width="218" height="42" rx="8" />
+              <text x="953" y="619">resilient delivery</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section stack-section reveal" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <p class="eyebrow">Technical Stack</p>
+          <h2 id="stack-title">Graph databases, backend services, data integration, analytics, visualization, AI retrieval, and production delivery.</h2>
+        </div>
+        <div class="skill-cloud" aria-label="Skills">
+          <span>Neo4j</span>
+          <span>Cypher</span>
+          <span>graph data modeling</span>
+          <span>nodes and relationships</span>
+          <span>centrality</span>
+          <span>graph theory</span>
+          <span>knowledge graphs</span>
+          <span>GraphQL for Neo4j</span>
+          <span>GDS-style analytics</span>
+          <span>recommendation systems</span>
+          <span>Java</span>
+          <span>Python</span>
+          <span>Spring Boot</span>
+          <span>FastAPI</span>
+          <span>Node.js</span>
+          <span>REST APIs</span>
+          <span>gRPC</span>
+          <span>GraphQL</span>
+          <span>Kafka</span>
+          <span>Spark</span>
+          <span>Hadoop</span>
+          <span>Hive</span>
+          <span>Snowflake</span>
+          <span>MongoDB</span>
+          <span>PostgreSQL</span>
+          <span>MySQL</span>
+          <span>Redis</span>
+          <span>AWS</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+          <span>Jenkins</span>
+          <span>GitHub Actions</span>
+          <span>Terraform</span>
+          <span>Grafana</span>
+          <span>Tableau</span>
+          <span>Power BI</span>
+          <span>OpenAI APIs</span>
+          <span>LangChain</span>
+          <span>LangGraph</span>
+        </div>
+      </section>
+
+      <section class="section experience-section reveal" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Professional Experience</p>
+          <h2>Every work experience bullet from the resume, with graph, supply-chain, integration, and backend impact preserved.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Mar 2025 - Present</span>
+              <strong>Sprouts AI</strong>
+              <em>Software Engineer | Chicago, IL</em>
+            </div>
+            <ul>
+              <li>Built an AI hiring agent in Python/FastAPI modeling candidates, skills, and roles as a graph of typed nodes and relationships, lifting recommendation accuracy 35% through embedding-based retrieval and relationship-weighted traversal queries over the candidate-skill-role graph.</li>
+              <li>Designed REST and gRPC microservice APIs and data integration pipelines syncing Greenhouse ATS, calendar systems, and OpenAI Responses API into a unified profile store, enabling sub-200ms query response across 50K+ candidate records.</li>
+              <li>Implemented Cypher-style relationship queries and graph-based scoring for candidate-role match analytics, surfacing 18% of stale matches and improving downstream recruiter conversion 25%.</li>
+              <li>Drove CI/CD automation on Docker/Kubernetes with GitHub Actions, infrastructure automation, and Grafana dashboards tracking query performance and graph data quality across 20+ services.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Aug 2023 - Feb 2025</span>
+              <strong>Resilience Inc</strong>
+              <em>Software Engineer | Chicago, IL</em>
+            </div>
+            <ul>
+              <li>Built MERN-stack microservices and REST APIs for a distributed learning platform serving 50K+ users, partnering with product and data science to translate engagement problems into relationship-based graph models linking learners, content, and outcomes.</li>
+              <li>Designed ETL pipelines syncing data between MongoDB, PostgreSQL, and analytics stores with 99% consistency, applying performance tuning that cut p99 API latency from 420ms to 110ms (~74% reduction).</li>
+              <li>Modeled student-content engagement as a graph of users, courses, sessions, and outcomes - building Cypher-style traversal queries for recommendation flows that lifted engagement 40%.</li>
+              <li>Established CI/CD on Jenkins and GitHub Actions with Docker/Kubernetes deployment automation across 12 microservices, reducing production incidents 60% and shipping weekly to production.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Apr 2018 - Aug 2023</span>
+              <strong>Tata Steel</strong>
+              <em>Software Engineer</em>
+            </div>
+            <ul>
+              <li>Architected Java/Spring Boot microservices for enterprise systems supporting Tata Steel's supply-chain and L&D operations, validating 80+ REST APIs and improving response times 40% with 99.99% uptime across product-lifecycle workflows.</li>
+              <li>Designed graph-style relationship data models for employee training, mentorship, and skills across 100K+ nodes and 2M+ relationships, powering recommendation-style insights on training paths and coaching matches and cutting manual administration 60%.</li>
+              <li>Built ETL data pipelines on Hadoop, Hive, Snowflake, and Kafka to ingest, transform, and sync supply-chain operational data across SQL and NoSQL systems, processing 50M+ daily records with 55% fewer pipeline failures via automated schema/freshness/reconciliation checks.</li>
+              <li>Drove Agile SDLC, CI/CD on Jenkins, and architecture design reviews across 10+ frontend/backend engineers, accelerating release frequency 3x with zero-rollback deployments and contributing to internal best practices and documentation.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section project-section reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>Knowledge-graph RAG, recommendation systems, data pipelines, low-latency feeds, systems programming, and product builds with source and demo links.</h2>
+        </div>
+
+        <div class="project-toolbar" role="group" aria-label="Project filters">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="graph">Graph</button>
+          <button class="filter-button" type="button" data-filter="ai">AI/RAG</button>
+          <button class="filter-button" type="button" data-filter="data">Data</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+          <button class="filter-button" type="button" data-filter="product">Product</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured" data-tags="graph ai product">
+            <div class="project-topline">
+              <span>Knowledge Graph RAG</span>
+              <span>LangGraph</span>
+            </div>
+            <h3>AskMyStore</h3>
+            <p>Agentic RAG assistant over product-catalog relationships with embedding retrieval, entity-style traversal, grounding, and answer relevance evaluation themes.</p>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured" data-tags="graph ai data">
+            <div class="project-topline">
+              <span>Recommendation Graph</span>
+              <span>IEEE</span>
+            </div>
+            <h3>Comparative Study of Movie Recommendation Systems</h3>
+            <p>Published IEEE recommendation research using user-movie relationships, collaborative filtering, feature engineering, and improved error functions.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+
+          <article class="project-card featured" data-tags="ai graph product">
+            <div class="project-topline">
+              <span>LLM Agent</span>
+              <span>Python</span>
+            </div>
+            <h3>LangChain Chat with Search</h3>
+            <p>Conversational AI agent using tool-calling over web and Wikipedia search, useful for relationship retrieval, entity lookup, and grounded response patterns.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured" data-tags="data product">
+            <div class="project-topline">
+              <span>Financial AI</span>
+              <span>Full Stack</span>
+            </div>
+            <h3>TradeSentinel</h3>
+            <p>Full-stack market insight platform with AI-powered analysis, serverless REST APIs, and product-grade workflows for financial decision support.</p>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured" data-tags="data systems">
+            <div class="project-topline">
+              <span>Streaming Pipeline</span>
+              <span>Java + Kafka</span>
+            </div>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Distributed event-driven pipeline for real-time market ingestion and SQL analytics, mapping streaming relationships into reliable analytics flows.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="data systems">
+            <div class="project-topline">
+              <span>Feed Handler</span>
+              <span>C++</span>
+            </div>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>High-throughput market data feed handler showing performance engineering, message correctness, and low-latency systems discipline.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline">
+              <span>Operating Systems</span>
+              <span>C</span>
+            </div>
+            <h3>Experimental Operating System</h3>
+            <p>Custom OS project with scheduling, memory management, and device driver concepts that strengthen runtime, debugging, and performance instincts.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline">
+              <span>Linux Kernel</span>
+              <span>C</span>
+            </div>
+            <h3>Character Device Driver</h3>
+            <p>Linux character device driver project focused on kernel interfaces, careful contracts, traceable behavior, and disciplined debugging.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline">
+              <span>Computer Architecture</span>
+              <span>Hardware</span>
+            </div>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Hardware lab project implementing processor fundamentals and reinforcing data-path correctness, performance, and verification discipline.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="product">
+            <div class="project-topline">
+              <span>Application Build</span>
+              <span>Web</span>
+            </div>
+            <h3>STRANGERS</h3>
+            <p>Interactive application project focused on maintainable product delivery, backend integration, and end-to-end implementation discipline.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="product">
+            <div class="project-topline">
+              <span>iOS App</span>
+              <span>Swift</span>
+            </div>
+            <h3>Pitch Perfect</h3>
+            <p>iOS application showing mobile product execution, media handling, and user-facing app fundamentals.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education-section reveal" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">Education & Publication</p>
+          <h2 id="education-title">Computer science foundations backed by graph-style systems, supply-chain data engineering, and published recommendation research.</h2>
+        </div>
+        <div class="education-grid">
+          <article>
+            <span>Graduate Study</span>
+            <h3>Illinois Institute of Technology</h3>
+            <p>M.S., Computer Science</p>
+          </article>
+          <article>
+            <span>Undergraduate Study</span>
+            <h3>National Institute of Technology, Calicut</h3>
+            <p>B.Tech, Computer Science</p>
+          </article>
+          <article>
+            <span>Publication</span>
+            <h3>IEEE Research</h3>
+            <p>Comparative Study of Movie Recommendation Systems using Feature Engineering.</p>
+            <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read Paper</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Graph-backed services, supply-chain data integration, relationship analytics, and production systems with measurable operational impact.</h2>
+          <p>
+            Dev Kumar | Chicago, IL | +1-312-532-8223 | devkumar.dklv@gmail.com
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:devkumar.dklv@gmail.com">Email</a>
+          <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
